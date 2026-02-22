@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "agentic-commerce": {
+      "command": "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+      "args": ["-m", "agentic_commerce"],
+      "cwd": "/Users/sunilvarun/Documents/agentic-commerce-mcp/src"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "max_price_per_item": 200,
+  "max_order_total": 500,
+  "require_checkout_confirmation": true
+}
